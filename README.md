@@ -52,3 +52,4 @@ From the obtained results of the above models, XGBoost Classifier has highest mo
 
 This project can be further extended to creation of browser extention or developed a GUI which takes the URL and predicts it's nature i.e., legitimate of phishing. *As of now, I am working towards the creation of browser extention for this project. And may even try the GUI option also.* The further developments will be updated at the earliest. 
 "# Phishing-Website-Detection-by-Machine-Learning-Techniques" 
+"# Phishing-Website-Detection-by-Machine-Learning-Techniques" 
