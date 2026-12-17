@@ -1,5 +1,8 @@
 # Phishing Website Detection by Machine Learning Techniques
 
+> **Provenance / credit:** This project is based on the original open project by [shreyagopal](https://github.com/shreyagopal/Phishing-Website-Detection-by-Machine-Learning-Techniques). I, Ali Usman Tajik, adapted and re-ran it for learning: studying the feature-extraction approach, training/comparing the models below, and recording the results. Credit for the original project design goes to its author; this repository is my adaptation, not a claim of original authorship.
+
+
 ## Objective
 A phishing website is a common social engineering method that mimics trustful uniform resource locators (URLs) and webpages. The objective of this project is to train machine learning models and deep neural nets on the dataset created to predict phishing websites. Both phishing and benign URLs of websites are gathered to form a dataset and from them required URL and website content-based features are extracted. The performance level of each model is measures and compared.
 
@@ -18,9 +21,9 @@ The below mentioned category of features are extracted from the URL data:
 3.   HTML & Javascript based Features<br>
           &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;In this category 4 features are extracted.
 
-*The details pertaining to these features are mentioned in the [URL Feature Extraction.ipynb.](https://github.com/shreyagopal/Phishing-Website-Detection-by-Machine-Learning-Techniques/blob/master/URL%20Feature%20Extraction.ipynb)[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shreyagopal/Phishing-Website-Detection-by-Machine-Learning-Techniques/blob/master/URL%20Feature%20Extraction.ipynb)*
+*The details pertaining to these features are mentioned in the [URL Feature Extraction.ipynb.](URL%20Feature%20Extraction.ipynb)[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AliTajikPrjacc/Phishing-Website-Detection-by-Machine-Learning-Techniques/blob/main/URL%20Feature%20Extraction.ipynb)*
 
-So, all together 17 features are extracted from the 10,000 URL dataset and are stored in '[5.urldata.csv](https://github.com/shreyagopal/Phishing-Website-Detection-by-Machine-Learning-Techniques/blob/master/DataFiles/5.urldata.csv)' file in the DataFiles folder.<br>
+So, all together 17 features are extracted from the 10,000 URL dataset and are stored in '[5.urldata.csv](DataFiles/5.urldata.csv)' file in the DataFiles folder.<br>
 The features are referenced from the https://archive.ics.uci.edu/ml/datasets/Phishing+Websites.
 
 ## Models & Training
@@ -41,7 +44,4 @@ This data set comes under classification problem, as the input URL is classified
 ## End Results
 From the obtained results of the above models, XGBoost Classifier has highest model performance of 86.4%. So the model is saved to the file '[XGBoostClassifier.pickle.dat]
 ### Next Steps
-
-This project can be further extended to creation of browser extention or developed a GUI which takes the URL and predicts it's nature i.e., legitimate of phishing. *As of now, I am working towards the creation of browser extention for this project. And may even try the GUI option also.* The further developments will be updated at the earliest. 
-"# Phishing-Website-Detection-by-Machine-Learning-Techniques" 
-"# Phishing-Website-Detection-by-Machine-Learning-Techniques" 
+Possible extensions include a browser extension or a small GUI/API that takes a URL and predicts whether it is legitimate or phishing.
