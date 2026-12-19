@@ -42,6 +42,33 @@ This data set comes under classification problem, as the input URL is classified
 
 
 ## End Results
-From the obtained results of the above models, XGBoost Classifier has highest model performance of 86.4%. So the model is saved to the file '[XGBoostClassifier.pickle.dat]
+From the obtained results of the above models, XGBoost Classifier has highest model performance of 86.4%. So the model is saved to the file `XGBoostClassifier.pickle.dat`
 ### Next Steps
 Possible extensions include a browser extension or a small GUI/API that takes a URL and predicts whether it is legitimate or phishing.
+
+
+## Tech stack
+Python · scikit-learn · XGBoost · pandas · Jupyter
+
+## Project structure
+```
+Phishing-Website-Detection-by-Machine-Learning-Techniques/
+├── URL Feature Extraction.ipynb                     # 17-feature extraction
+├── Phishing Website Detection_Models & Training.ipynb
+├── URLFeatureExtraction.py
+├── DataFiles/                                       # extracted feature CSVs
+└── XGBoostClassifier.pickle.dat                     # best model (86.4%)
+```
+
+## How to run
+```bash
+git clone https://github.com/AliTajikPrjacc/Phishing-Website-Detection-by-Machine-Learning-Techniques.git
+pip install scikit-learn xgboost pandas numpy matplotlib
+jupyter notebook
+```
+Run the feature-extraction notebook first, then the models/training notebook (80/20 train-test split: 8,000 train / 2,000 test).
+
+---
+
+**Author:** Ali Usman Tajik — software engineer (full-stack, AI/ML, DevSecOps), Mardan, Pakistan.  
+**Contact:** aliktajik@gmail.com · [LinkedIn](https://www.linkedin.com/in/ali-tajik-b6a3ba3aa) · [GitHub](https://github.com/AliTajikPrjacc)
