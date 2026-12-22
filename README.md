@@ -56,6 +56,8 @@ Phishing-Website-Detection-by-Machine-Learning-Techniques/
 ├── URL Feature Extraction.ipynb                     # 17-feature extraction
 ├── Phishing Website Detection_Models & Training.ipynb
 ├── URLFeatureExtraction.py
+├── requirements.txt
+├── tests/test_url_feature_extraction.py  # offline unit tests
 ├── DataFiles/                                       # extracted feature CSVs
 └── XGBoostClassifier.pickle.dat                     # best model (86.4%)
 ```
@@ -64,7 +66,8 @@ Phishing-Website-Detection-by-Machine-Learning-Techniques/
 ```bash
 git clone https://github.com/AliTajikPrjacc/Phishing-Website-Detection-by-Machine-Learning-Techniques.git
 cd Phishing-Website-Detection-by-Machine-Learning-Techniques
-pip install scikit-learn xgboost pandas numpy matplotlib
+pip install -r requirements.txt
+python -m unittest discover -s tests -v   # offline feature tests, no network needed
 jupyter notebook
 ```
 Run the feature-extraction notebook first, then the models/training notebook (80/20 train-test split: 8,000 train / 2,000 test).

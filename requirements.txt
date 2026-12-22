@@ -1,0 +1,11 @@
+# Feature extraction (URLFeatureExtraction.py)
+beautifulsoup4
+requests
+
+# Model training / notebooks
+numpy
+pandas
+matplotlib
+scikit-learn
+xgboost
+jupyter
